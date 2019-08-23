@@ -1,4 +1,0 @@
-Solomon
-Bowen
-Liony 
-Andy
