@@ -43,6 +43,9 @@ Our concept deals with social and mobile contexts. We want to create a solution 
 # Plan of Work
 There are several stages of the project. In each stage, the team members would work together to make sure the project plan would be completed on time. The plan timebox shows below.
 
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/worktime.PNG" width=800>
+
+
 ###  Milestone 1
 
 The team would complete the project proposal. All the team members have been distributed with different tasks, for example, reviewing background paper, making timebox, making user scenario and so on. The team members would discuss the key findings and summarize them together.
