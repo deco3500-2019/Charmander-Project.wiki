@@ -23,7 +23,7 @@ Many applications have been made to help people learn a new language. Here we ta
 
 Table X. Existing Game Solution
 
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/reference.PNG" width=500 text-align=center>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/reference.PNG" width=500 align="middle">
 
 Of the three apps above, Duolingo revealed that their apps work well. This is based on the research they did with the data they obtained. This application has been tested using A / B Testing which works to find applications that still provide motivation. In addition, learning to use Duolingo for 34 hours is the same as language learning at university for one semester.
  
