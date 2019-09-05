@@ -74,6 +74,8 @@ The team will hold the meetings according to the SPACER rules.
 <b>Agenda(A):</b> The team should make a time plan prior to each meeting, this plan may include meeting locations, attending team members, attending time and meeting content. Make sure each member knows what would be going on.
 Conduct: The team members should obey the meeting rules, plans and arrive on time. Any time when a team member is not able to come, he or she should inform all other team members. 
 
+<b>Conmunication(C):</b> When something emergency happens that prevents the teammate from attending the group activities, they have to connect to the rest of the teammates and explain the situation. Besides, if any of us feel confused about the theory or feel terrible about the tasks, our team has the responsibility to help them out.
+
 <b>Expectations(E):</b> The team should express the expectations at the very beginning of each meeting.
 
 <b>Roles(R):</b> Decide the roles of the team and explain the purpose when starting the meeting.
