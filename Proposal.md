@@ -1,3 +1,4 @@
+<p style="text-align:justify>
 # 1.Introduction
 From previous domain research of PG0115, We know that the traditional language tutorial makes it easy for learners to get bored, and it doesn't really motivate them to learn new languages. The game-based learning method has a significant effect on improving learning interest and stimulating learning motivation. So we are going to make a language learning platform based on the game similar to Duolingo (an existed app), let users choose online to match nearby users or users in other regions to play games such as listening and answering, looking at the words, choosing words based on the meaning of words, etc., the fastest person who chooses the correct answer will get victory. We intend to put some interesting questions related to language learning into the platform for users to answer, so as to attract users, stimulate their enthusiasm for learning a new language, and finally enable them to learn useful language knowledge during the game.
 
@@ -138,3 +139,4 @@ When a disagreement arises, team members should respect others’ opinions, and 
 * People might respond to the project without enough rationale because they less prefer playing
 * People might have a negative response to the project because they don’t want to interact with others
 * People might feel excited, as it is the product they truly need
+</p>
