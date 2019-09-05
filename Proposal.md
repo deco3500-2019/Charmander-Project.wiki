@@ -165,7 +165,7 @@ The team should be regularly updated any progress so that team members all are c
 When a disagreement arises, team members should respect others’ opinions, and should try to make the team step forward towards the same direction instead of defending different opinions all the time. The team members should communicate with each other and rethink others’ ideas or opinions to avoid a dispute or any meaningless debate. The team leader is also responsible to coordinate any possible debate.
 
 
-# SCORE Analysis
+# 5.SCORE Analysis
 
 ### Strengths within the team
 * Access to the high proficiency of user experience research methods
@@ -197,3 +197,21 @@ When a disagreement arises, team members should respect others’ opinions, and 
 * People might respond to the project without enough rationale because they less prefer playing
 * People might have a negative response to the project because they don’t want to interact with others
 * People might feel excited, as it is the product they truly need
+
+# 6.Reference
+Gee, J. P. . (2010). Situated language and learning: a critique of traditional schooling. Literacy, 40(1), 58-59.
+
+Berns, A. , Gonzalez-Pardo, A. , & Camacho, D. . (2013). Game-like language learning in 3-d virtual environments. Computers & Education, 60(1).
+
+Donmus, V. (2010). The use of social networks in educational computer-game based foreign language learning. Procedia - Social and Behavioral Sciences, 9(1), 1497-1503.
+
+Chacon, S. (2018). MIT Scientists prove adults learn language to fluency nearly as well as children. [online] Medium. Available at: https://medium.com/@chacon/mit-scientists-prove-adults-learn-language-to-fluency-nearly-as-well-as-children-1de888d1d45f [Accessed 3 Sep. 2019].
+
+Sawir, E., Marginson, S., Deumert, A., Nyland, C., & Ramia, G. (2008). Loneliness and international students: An Australian study. Journal of studies in international education, 12(2), 148-180.
+
+Maybin, J. (2006). Situated language and learning: A critique of traditional schooling. Literacy, 40(1), 58-59.
+
+Sherry, M., Thomas, P., & Chui, W. H. (2010). International students: A vulnerable student population. Higher education, 60(1), 33-46.
+
+Hayes, R. L., & Lin, H. R. (1994). Coming to America: Developing social support systems for international students. Journal of Multicultural counseling and Development, 22(1), 7-16.
+BibTe
