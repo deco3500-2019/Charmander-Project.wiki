@@ -1,6 +1,6 @@
 
 # 1.Introduction
-<p style="text-align= justify">From previous domain research of PG0115, we know that the traditional language tutorial makes it easy for learners to get bored, and it does not really motivate them to learn new languages. The game-based learning method has a significant effect on improving learning interest and stimulating learning motivation. So we are going to make a language learning platform based on the game similar to Duolingo (an existed app), let users choose online to match nearby users or users in other regions to play games such as listening and answering, looking at the words, choosing words based on the meaning of words, etc., the fastest person who chooses the correct answer will get victory. We intend to put some interesting questions related to language learning into the platform for users to answer, so as to attract users, stimulate their enthusiasm for learning a new language, and finally enable them to learn useful language knowledge during the game.</p>
+<p style="text-align= justify">From previous domain research of PG0115, we know that the traditional language tutorial makes it easy for learners to get bored, and it does not really motivate them to learn new languages. The game-based learning method has a significant effect on improving learning interest and stimulating learning motivation. So we are going to make a language learning platform based on the game similar to Duolingo (an existed app), let users choose online to match nearby users or users in other regions to play games such as listening and answering, looking at the words, choosing words based on the meaning of words, etc. We intend to put some interesting questions related to language learning into the platform for users to answer, so as to attract users, stimulate their enthusiasm for learning a new language, and finally enable them to learn useful language knowledge during the game.</p>
 
 # 2.Domain/Problem Space
 We first started our exploring at studying problem space about what the language barrier may lead to so that we can be based on that to customize our design principles. The language barrier affects the foreign people in every aspect of their daily life, especially, the low-quality communication between patients and clinicians that impacts on a health outcome (Brach, 2015) and limiting international students’ opportunities to interact with the local culture that makes culture misunderstanding (Kenneth,2009). From the research by Mark Sherry, the journal indicates that there are more than 60% of the international students in the University of Toledo felt that their culture was not understood enough on campus (Sherry & Thomas & Chui, 2009). Besides, language competence becomes one of the most crucial factors that link severe loneliness and low self-esteem of international students (Hojat,1982; Peplau & Perlman,1982).
@@ -55,7 +55,7 @@ The team’s focus would be obtaining products’ needs, say, what are the users
 
 ### Milestone 3
 
-In this stage, the team would focus on prototype design. First of all, the team would make a low fidelity prototype, but would not put too much effort on interaction or aesthetic design. The basic aim is the early stage is to test the core function. And improve the interface according to the initial usability test. Second, the team would complete the medium-fidelity prototype design, using tools such as adobe xd. The product would be mature at this stage.
+In this stage, the team would focus on prototype design. First of all, the team would make a low fidelity prototype, but would not put too much effort on interaction or aesthetic design. The basic aim in the early stage is to test the core function and improve the interface according to the initial usability test outcome. Second, the team would complete the medium-fidelity prototype design, using tools such as adobe xd. The product would be mature at this stage.
 
 ### Milestone 4
 
@@ -142,8 +142,10 @@ Conduct: The team members should obey the meeting rules, plans and arrive on tim
 
 ## 4.2 Team communication
 
-Communication tools: WeChat, Email(mainly use WeChat group for online discussion).
-Document: Google drive, github(url: )
+Communication tools: WeChat, Email(mainly use WeChat group for online discussion)
+
+Document: Google drive, github(url: https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal)
+
 Meeting time: Monday 2pm & Friday 2pm
 
 ### 4.2.1 Engagement
