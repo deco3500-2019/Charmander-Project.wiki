@@ -93,5 +93,8 @@ The team should be regularly updated any progress so that team members all are c
 ### 4.2.4 Dispute resolution
 When a disagreement arises, team members should respect others’ opinions, and should try to make the team step forward towards the same direction instead of defending different opinions all the time. The team members should communicate with each other and rethink others’ ideas or opinions to avoid a dispute or any meaningless debate. The team leader is also responsible to coordinate any possible debate.
 
-
-
+# SCORE Analysis
+### Strengths within the team
+* Access to the high proficiency of user experience research methods
+* Every team member has the experience of multiple design iterations
+* We are familiar with each other and all of us have the patience to deal with the tough problems
