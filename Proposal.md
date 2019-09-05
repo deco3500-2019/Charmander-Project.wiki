@@ -1,6 +1,6 @@
 
 # 1.Introduction
-<p style="text-align= justify";padding-left=5px>From previous domain research of PG0115, We know that the traditional language tutorial makes it easy for learners to get bored, and it doesn't really motivate them to learn new languages. The game-based learning method has a significant effect on improving learning interest and stimulating learning motivation. So we are going to make a language learning platform based on the game similar to Duolingo (an existed app), let users choose online to match nearby users or users in other regions to play games such as listening and answering, looking at the words, choosing words based on the meaning of words, etc., the fastest person who chooses the correct answer will get victory. We intend to put some interesting questions related to language learning into the platform for users to answer, so as to attract users, stimulate their enthusiasm for learning a new language, and finally enable them to learn useful language knowledge during the game.</p>
+<p style="text-align= justify">From previous domain research of PG0115, We know that the traditional language tutorial makes it easy for learners to get bored, and it doesn't really motivate them to learn new languages. The game-based learning method has a significant effect on improving learning interest and stimulating learning motivation. So we are going to make a language learning platform based on the game similar to Duolingo (an existed app), let users choose online to match nearby users or users in other regions to play games such as listening and answering, looking at the words, choosing words based on the meaning of words, etc., the fastest person who chooses the correct answer will get victory. We intend to put some interesting questions related to language learning into the platform for users to answer, so as to attract users, stimulate their enthusiasm for learning a new language, and finally enable them to learn useful language knowledge during the game.</p>
 
 # 2.Domain/Problem Space
 We first started our exploring at studying problem space about what the language barrier may lead to so that we can be based on that to customize our design principles. The language barrier affects the foreign people in every aspect of their daily life, especially, the low-quality communication between patients and clinicians that impacts on a health outcome (Brach, 2015) and limiting international students’ opportunities to interact with the local culture that makes culture misunderstanding (Kenneth,2009). From the research by Mark Sherry, the journal indicates that there are more than 60% of the international students in the University of Toledo felt that their culture was not understood enough on campus (Sherry & Thomas & Chui, 2009). Besides, language competence becomes one of the most crucial factors that link severe loneliness and low self-esteem of international students (Hojat,1982; Peplau & Perlman,1982).
@@ -67,7 +67,65 @@ The team could start to conduct some more evaluation, such as product usability 
 Team name: Charmander 
 Team project: Learning a new language
 
-## 4.1 Team meetings
+## 4.1 Team members
+###Sulaiman Ma<br>
+Phone number: 0452 380 521<br>
+Preferred email: 379043678@QQ.COM<br>
+Program: Master of Interaction Design<br>
+#### Aspiration & Goals: 
+* Get familiar with the entire process of designing a social mobile platform.
+#### Role in the Team: 
+* Produce ideas
+* UI&Ux designer
+
+###Bowen Jiang<br>
+Phone number: 0476 260 282<br>
+Preferred email: b.jiang1@uqconnect.edu.au<br>
+Program: Master of Interaction Design<br>
+#### Aspiration & Goals: 
+* Get to experience more planned design iterations
+* Learn more evaluation methods 
+* Learn more design theories and principles
+
+#### Role in the Team: 
+* UX & UI researcher
+* Programmer
+* Data analysis 
+
+###Liony Lumombo<br>
+Phone number: 0478 186 269<br>
+Preferred email: lionylumombo@gmail.com<br>
+Program: Master of Interaction Design<br>
+#### Aspiration & Goals: 
+* Learn about what kind of design is and what is the relation between social/mobile with it.
+
+#### Role in the Team: 
+* Get the ideas from existed solution
+* Define the target audience
+* Code 
+* Design
+
+###Kun An<br>
+Phone number: 0412 396 996<br>
+Preferred email: Kun.An@uqconnect.edu.au<br>
+Program: Master of Information Technology<br>
+#### Aspiration & Goals: 
+* Gain knowledge in relation to social and mobile field
+* Learn how to better communicate with team members
+* Know more about UX
+* Hope the final product would be loved by students
+
+
+#### Role in the Team: 
+* Interact with each team member
+* Come up with ideas
+* Make a time plan
+* Conduct user test
+* Analysis
+
+
+
+## 4.2 Team meetings
 
 The team will hold the meetings according to the SPACER rules.
 
