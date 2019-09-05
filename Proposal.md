@@ -20,14 +20,13 @@ The online course consists of some simple language topics, such as greeting, cul
 ## Existing Solution
 Many applications have been made to help people learn a new language. Here we take 3 examples that we reference, namely Duolingo, Lingvist, and Cambly. A comparison of each application can be seen in Table X.
 
+Table X. Existing Game Solution
+
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/reference.PNG" width=500 align=center>
+
 Of the three apps above, Duolingo revealed that their apps work well. This is based on the research they did with the data they obtained. This application has been tested using A / B Testing which works to find applications that still provide motivation. In addition, learning to use Duolingo for 34 hours is the same as language learning at university for one semester.
  
 Therefore, we want to make an application similar to Duolingo, but with real challenges. With people who can be approached according to the closest distance. This aims to have a direct discussion with other people who also use the same application. Our inspirational application is QuizUp. This application uses the concept of quizzes with realtime questions on two different devices. Users are asked to answer as quickly as possible until reaching the finish limit to determine the winner.
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
 
 ## Target User/Audience
 Initially, we had the same target audience as Duolingo, aged 7-25 years. But because the range is too large, we reduce it to 18-24. Learning for children is different from learning for adults. Children are believed to be able to learn languages ​​better than adults. Even so, according to MIT research (Chacon, 2018), adults are able to learn new languages ​​as well as young children. In the same article, the authors explain that people experience a decline in learning in the age range of 17-18 years due to changes in social conditions. This age is the transition period to work and higher education. Adult students over that age are slower at mastering the language they learn. Compared to children who have more than 5 hours of class time, adults do not have the same amount of time. Activities such as work limit the person to learn it. However, that does not prevent adult learners from becoming fluent in certain languages.
