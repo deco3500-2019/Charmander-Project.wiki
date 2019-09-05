@@ -66,7 +66,7 @@ Team name: Charmander
 Team project: Learning a new language
 
 ## 4.1 Team members
-###Sulaiman Ma<br>
+### Sulaiman Ma<br>
 Phone number: 0452 380 521<br>
 Preferred email: 379043678@QQ.COM<br>
 Program: Master of Interaction Design<br>
@@ -75,8 +75,8 @@ Program: Master of Interaction Design<br>
 #### Role in the Team: 
 * Produce ideas
 * UI&Ux designer
-
-###Bowen Jiang<br>
+---
+### Bowen Jiang<br>
 Phone number: 0476 260 282<br>
 Preferred email: b.jiang1@uqconnect.edu.au<br>
 Program: Master of Interaction Design<br>
@@ -89,8 +89,8 @@ Program: Master of Interaction Design<br>
 * UX & UI researcher
 * Programmer
 * Data analysis 
-
-###Liony Lumombo<br>
+---
+### Liony Lumombo<br>
 Phone number: 0478 186 269<br>
 Preferred email: lionylumombo@gmail.com<br>
 Program: Master of Interaction Design<br>
@@ -102,8 +102,8 @@ Program: Master of Interaction Design<br>
 * Define the target audience
 * Code 
 * Design
-
-###Kun An<br>
+---
+### Kun An<br>
 Phone number: 0412 396 996<br>
 Preferred email: Kun.An@uqconnect.edu.au<br>
 Program: Master of Information Technology<br>
