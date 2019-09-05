@@ -22,7 +22,7 @@ Many applications have been made to help people learn a new language. Here we ta
 
 Table X. Existing Game Solution
 
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/reference.PNG" width=500 align=center>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/reference.PNG" width=500 text-align=center>
 
 Of the three apps above, Duolingo revealed that their apps work well. This is based on the research they did with the data they obtained. This application has been tested using A / B Testing which works to find applications that still provide motivation. In addition, learning to use Duolingo for 34 hours is the same as language learning at university for one semester.
  
@@ -33,9 +33,9 @@ Initially, we had the same target audience as Duolingo, aged 7-25 years. But bec
 
 ## Design Personas
 According to our target audience, we create two personas for the apps. One is Jay and the other one is Anna. They have different personalities and different age based on our age range. Details for personas can be found in Figure X and Figure X.
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Persona%20Jay.jpg" width=600>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Persona%20Jay.jpg" width=600 text-align=center>
 
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Persona%20Anna.jpg" width=600>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Persona%20Anna.jpg" width=600 text-align=center>
 
 ## Social/Mobile Theory
 Our concept deals with social and mobile contexts. We want to create a solution that can make people interact with other people in real life, not only through digital. The existing solutions that we found have limitations with social. Cambly is an application that uses video calls as its main feature. Users can talk directly with other people wherever they are, in any country. Social, but not mobile. Mobile technology changes according to the surrounding conditions. While Cambly can be accessed anywhere, but will not be affected by the surrounding conditions. Therefore, we want to create a solution where users can compete like Duolingo with people in the same radius. If the user does not find it, the user will move to find opponents elsewhere. If they find him/her, they will have a chance to talk and discuss together and also practice what they have learned.
