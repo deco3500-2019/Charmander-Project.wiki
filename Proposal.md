@@ -1,14 +1,14 @@
-# Introduction
+# 1.Introduction
 From previous domain research of PG0115, We know that the traditional language tutorial makes it easy for learners to get bored, and it doesn't really motivate them to learn new languages. The game-based learning method has a significant effect on improving learning interest and stimulating learning motivation. So we are going to make a language learning platform based on the game similar to Duolingo (an existed app), let users choose online to match nearby users or users in other regions to play games such as listening and answering, looking at the words, choosing words based on the meaning of words, etc., the fastest person who chooses the correct answer will get victory. We intend to put some interesting questions related to language learning into the platform for users to answer, so as to attract users, stimulate their enthusiasm for learning a new language, and finally enable them to learn useful language knowledge during the game.
 
-# Domain/Problem Space
+# 2.Domain/Problem Space
 We first started our exploring at studying problem space about what the language barrier may lead to so that we can be based on that to customize our design principles. The language barrier affects the foreign people in every aspect of their daily life, especially, the low-quality communication between patients and clinicians that impacts on a health outcome (Brach, 2015) and limiting international students’ opportunities to interact with the local culture that makes culture misunderstanding (Kenneth,2009). From the research by Mark Sherry, the journal indicates that there are more than 60% of the international students in the University of Toledo felt that their culture was not understood enough on campus (Sherry & Thomas & Chui, 2009). Besides, language competence becomes one of the most crucial factors that link severe loneliness and low self-esteem of international students (Hojat,1982; Peplau & Perlman,1982).
 
 
 
 Our domain is learning a new language. With the intensification of globalization, learning a new language has become the demand of more and more people, and it is also the difficulty that many international students must overcome. However, traditional language learning has been criticized by learners because of its single and boring mode, which has also led to many students' low learning efficiency and lack of motivation(J.P. Gee, 2010). From the previous study,  I found an interesting insight that games can make language learning easier, faster and more fun. Because the game can have immediate feedback, and the sense of accomplishment after winning can stimulate the desire to learn. Besides, the game can motivate them to win the game by letting the user compete with others. This way of the game provides users with an interesting interactive learning method(Berns et al., 2013). So we want to combine the game with language learning together. We want to create a game where new language learners and other learners compete to answer questions to make the learning process more interesting. However, it should not be ignored that educational games should be used with different methods and techniques of teaching rather than alone(Vildan Donmus,2010). So we are going to put different types of questions into the game, such as listening and answering, looking at the words, choosing words based on the meaning of words, etc.
 
-# Design Opportunity / Concept
+# 3.Design Opportunity / Concept
 ## Design concept
 
 The initial idea of the project is to build an application that could help students learn a  new language in an interactive and interesting way. The main form of the concept is based on a mobile app which is a simple and acceptable way for the first users and the cost of usage is relatively lower. 
@@ -51,5 +51,47 @@ In this stage, the team would focus on prototype design. First of all, the team 
 ### Milestone 4
 
 The team could start to conduct some more evaluation, such as product usability tests, to assess the function, interaction, and usability of the system. And accordingly, further improve the design. During this stage, the team should notice the feedback of primary users and make any functional change if necessary. 
+
+# 4.Team
+Team name: Charmander 
+Team project: Learning a new language
+
+## 4.1 Team meetings
+
+The team will hold the meetings according to the SPACER rules.
+
+<b>Safety(S):</b> Each time the team starts the meeting should make sure the safety of the environment, for example, check out the exits of the meeting locations.
+
+<b>Purpose(P):</b> The team should set the goals of each meeting and make sure that each member is clear with the defined and measurable aims.
+
+<b>Agenda(A):</b> The team should make a time plan prior to each meeting, this plan may include meeting locations, attending team members, attending time and meeting content. Make sure each member knows what would be going on.
+Conduct: The team members should obey the meeting rules, plans and arrive on time. Any time when a team member is not able to come, he or she should inform all other team members. 
+
+<b>Expectations(E):</b> The team should express the expectations at the very beginning of each meeting.
+
+<b>Roles(R):</b> Decide the roles of the team and explain the purpose when starting the meeting.
+
+## 4.2 Team communication
+
+Communication tools: WeChat, Email(mainly use WeChat group for online discussion).
+Document: Google drive, github(url: )
+Meeting time: Monday 2pm & Friday 2pm
+
+### 4.2.1 Engagement
+The team leader should be responsible for the engagement of each member.
+Each team member should be open and share their opinions and ideas whenever they want.
+Each team member should respect different kinds of opinions in order to avoid debates.
+
+### 4.2.2 Absence
+If a team member is unable to attend a meeting, a request should be sent in advance to the team to let all members know.
+If the team leader is unable to attend a meeting, the rest of the team members should hold the meeting. If the team leader quits the team, the rest of the team members should vote for a new team leader.
+
+### 4.2.3 Task division
+The team will discuss task allocation on Monday’s meeting and the weekly workshops, as well as the online Wechat group. The team will discuss the specific work division so that each member should be clear about what specific tasks need to be done. If there are any disagreements regarding the allocation of tasks, the team will discuss the details and resolve the issue to make sure that each member is satisfied.
+The team should be regularly updated any progress so that team members all are clearly the work is ongoing. If any team members have trouble completing the allocated tasks, other members should help to make sure the tasks will be completed on time. The team could also set reminders in relation to the deadlines to avoid failure of completing a task. 
+
+### 4.2.4 Dispute resolution
+When a disagreement arises, team members should respect others’ opinions, and should try to make the team step forward towards the same direction instead of defending different opinions all the time. The team members should communicate with each other and rethink others’ ideas or opinions to avoid a dispute or any meaningless debate. The team leader is also responsible to coordinate any possible debate.
+
 
 
