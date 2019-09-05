@@ -98,3 +98,5 @@ When a disagreement arises, team members should respect others’ opinions, and 
 * Access to the high proficiency of user experience research methods
 * Every team member has the experience of multiple design iterations
 * We are familiar with each other and all of us have the patience to deal with the tough problems
+
+# Strengths around the project concept - ie. access to resources, user groups.
