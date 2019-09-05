@@ -36,3 +36,20 @@ Our concept deals with social and mobile contexts. We want to create a solution 
 # Plan of Work
 There are several stages of the project. In each stage, the team members would work together to make sure the project plan would be completed on time. The plan timebox shows below.
 
+###  Milestone 1
+
+The team would complete the project proposal. All the team members have been distributed with different tasks, for example, reviewing background paper, making timebox, making user scenario and so on. The team members would discuss the key findings and summarize them together.
+
+### Milestone 2
+
+The team’s focus would be obtaining products’ needs, say, what are the users’ basic needs and expected needs when learning a new language. Prior to making a prototype, the team should make sense of these needs and prioritize them in order to improve the initial concept of the project. 
+
+### Milestone 3
+
+In this stage, the team would focus on prototype design. First of all, the team would make a low fidelity prototype, but would not put too much effort on interaction or aesthetic design. The basic aim is the early stage is to test the core function. And improve the interface according to the initial usability test. Second, the team would complete the medium-fidelity prototype design, using tools such as adobe xd. The product would be mature at this stage.
+
+### Milestone 4
+
+The team could start to conduct some more evaluation, such as product usability tests, to assess the function, interaction, and usability of the system. And accordingly, further improve the design. During this stage, the team should notice the feedback of primary users and make any functional change if necessary. 
+
+
