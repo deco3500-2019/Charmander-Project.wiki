@@ -24,11 +24,17 @@ Of the three apps above, Duolingo revealed that their apps work well. This is ba
  
 Therefore, we want to make an application similar to Duolingo, but with real challenges. With people who can be approached according to the closest distance. This aims to have a direct discussion with other people who also use the same application. Our inspirational application is QuizUp. This application uses the concept of quizzes with realtime questions on two different devices. Users are asked to answer as quickly as possible until reaching the finish limit to determine the winner.
 
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
+
 ## Target User/Audience
 Initially, we had the same target audience as Duolingo, aged 7-25 years. But because the range is too large, we reduce it to 18-24. Learning for children is different from learning for adults. Children are believed to be able to learn languages ​​better than adults. Even so, according to MIT research (Chacon, 2018), adults are able to learn new languages ​​as well as young children. In the same article, the authors explain that people experience a decline in learning in the age range of 17-18 years due to changes in social conditions. This age is the transition period to work and higher education. Adult students over that age are slower at mastering the language they learn. Compared to children who have more than 5 hours of class time, adults do not have the same amount of time. Activities such as work limit the person to learn it. However, that does not prevent adult learners from becoming fluent in certain languages.
 
 ## Design Personas
 According to our target audience, we create two personas for the apps. One is Jay and the other one is Anna. They have different personalities and different age based on our age range. Details for personas can be found in Figure X and Figure X.
+![Persona Anna](https://github.com/deco3500-2019/Charmander-Project/blob/master/Persona%20Anna.jpg)
 
 ## Social/Mobile Theory
 Our concept deals with social and mobile contexts. We want to create a solution that can make people interact with other people in real life, not only through digital. The existing solutions that we found have limitations with social. Cambly is an application that uses video calls as its main feature. Users can talk directly with other people wherever they are, in any country. Social, but not mobile. Mobile technology changes according to the surrounding conditions. While Cambly can be accessed anywhere, but will not be affected by the surrounding conditions. Therefore, we want to create a solution where users can compete like Duolingo with people in the same radius. If the user does not find it, the user will move to find opponents elsewhere. If they find him/her, they will have a chance to talk and discuss together and also practice what they have learned.
