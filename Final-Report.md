@@ -109,16 +109,16 @@ As above, in the online course page, we provide different topics to users, they 
 
 * Matching
 
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game1.png" alt="Medium Game 1" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game2.png" alt="Medium Game 2" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game3.png" alt="Medium Game 3" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game4.png" alt="Medium Game 4" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game5.png" alt="Medium Game 5" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game6.png" alt="Medium Game 6" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game7.png" alt="Medium Game 7" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game8.png" alt="Medium Game 8" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game9.png" alt="Medium Game 9" width=150>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game10.png" alt="Medium Game 10" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game1.png" alt="Medium Game 1" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game2.png" alt="Medium Game 2" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game3.png" alt="Medium Game 3" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game4.png" alt="Medium Game 4" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game5.png" alt="Medium Game 5" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game6.png" alt="Medium Game 6" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game7.png" alt="Medium Game 7" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game8.png" alt="Medium Game 8" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game9.png" alt="Medium Game 9" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game10.png" alt="Medium Game 10" width=100>
 
 
 In this part, if users click the lightning label, they will enter the matching page, and they can choose to do a digital match or physical match. For digital match, they will be matched by a person according to the scope they choose. And both of them need to start to pick the correct image for the given words at the same time, and the one who answers it faster and right will get the score. For the physical matches, users will randomly match with a person according to the scope they chose. And after they hot matched, they will enter a chat window to talk with each other, they can share their location with the other one, in this way he/she will know his location and decide whether to meet him/her or not. And there is a help button if people click that, it will be some security tips providing to them for ensuring their safety.
