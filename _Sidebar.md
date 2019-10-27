@@ -25,10 +25,10 @@
 
 # Final Report
 
-* [Conference Poster](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+* [Conference Poster and Website](https://github.com/deco3500-2019/Charmander-Project/wiki/Final-Report#conference-poster-and-website)
+* [Project Summary](https://github.com/deco3500-2019/Charmander-Project/wiki/Final-Report#project-summary)
+* [Process](https://github.com/deco3500-2019/Charmander-Project/wiki/Final-Report#process)
+    * [Stage 1 - Low Fidelity Prototype](https://github.com/deco3500-2019/Charmander-Project/wiki/Final-Report#stage-1-low-fidelity-prototype)
     * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
     * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
