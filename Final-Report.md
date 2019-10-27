@@ -40,6 +40,17 @@ Of course, before making the final paper prototype, the team decides to conduct 
 After considering all possible functionalities that can meet the users’ needs in the app, we accomplish the paper prototype. The images below are the pages of each page, there is also a concise introduction of these pages.
 
 * Online Courses 
+<p align="center">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/basic-topic.JPG" alt="Basic and Topic Pages" width=300></p>
+<p align="center">
+<i>Basic Learning (Left) and Topic Learning (Right)</i>
+</p>
+
+<p align="center">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/learning-method.JPG" alt="Three Learning Method" width=500></p>
+<p align="center">
+<i>Three Different Learning Methods</i>
+</p>
 
 
 1. Basic language: including greetings, numbers. To make sure users first grasp the basic daily language, which is appropriate for beginners. Users need to click the icons in the middle to enter into the learning page.
@@ -54,11 +65,27 @@ After considering all possible functionalities that can meet the users’ needs 
 
 * Games
 
+<p align="center">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/paper-online.JPG" alt="Online Game" width=500></p>
+<p align="center">
+<i>Online Game</i>
+</p>
+
+<p align="center">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/paper-offline.JPG" alt="Offline Game" width=500></p>
+<p align="center">
+<i>Offline Game</i>
+</p>
 
 On the game page, we provide three different modes that are Bronze league, Match around and Play with friends respectively. Briefly, the Bronze league is a rank that lists all the users who are learning a new language and the experience and the awards they gain through the system. Match around provides two kinds of game, digital and physical. If users choose the digital mode, they will match an opponent and have a quiz with him or her. If users choose the physical mode, they will match people around them based on setting the radius and enter into a chat channel where they are able to decide whether they would like to have a meeting offline and exchange any learning experience.
     
 * Profile
 
+<p align="center">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/paper-profile.JPG" alt="Profile Page" width=200></p>
+<p align="center">
+<i>Profile Page</i>
+</p>
 
 In the profile page, users are allowed to set the language they are into and change the learning level to the beginner or advanced learner. They are also able to browse the achievement they have accomplished and friends they have added.
 
@@ -149,6 +176,25 @@ Last but not least, it is we should make it more easy for users to understand ho
 ## Stage 3 Final product
 ### High Fidelity Prototype
 ![Final](https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/final.JPG)
+
+<p align="center">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-1.png" alt="HFP Page 1" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-2.png" alt="HFP Page 2" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-3.png" alt="HFP Page 3" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-4.png" alt="HFP Page 4" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-5.png" alt="HFP Page 5" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-6.png" alt="HFP Page 6" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-7.png" alt="HFP Page 7" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-8.png" alt="HFP Page 8" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-9.png" alt="HFP Page 9" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-10.png" alt="HFP Page 10" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-11.png" alt="HFP Page 11" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-12.png" alt="HFP Page 12" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-13.png" alt="HFP Page 13" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-14.png" alt="HFP Page 14" width="100">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-15.png" alt="HFP Page 15" width="100">
+
+</p>
 
 ### Project Process Reflection
 
