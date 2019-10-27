@@ -131,6 +131,13 @@ According to the evaluation of interview 1 and interview 2, we plan to choose th
 
 * Online course
 
+<p align="center">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game1.png" alt="medium-online-course1" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game2.png" alt="medium-online-course2" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game3.png" alt="medium-online-course3" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game4.png" alt="medium-online-course4" width=100>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game5.png" alt="medium-online-course5" width=100>
+</p>
 
 As above, in the online course page, we provide different topics to users, they can choose what they want by clicking it, and for the topic of food and drinks, they will learn a lot of words, and the pronunciation, picture, and meaning and Chinese characters of that word are provided for them to learn. For travel talk, there are some poem sentences and translation about traveling is provided for them to learn.
 
