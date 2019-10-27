@@ -1,2 +1,1 @@
-Welcome to the Charmander-Project wiki!
-We are team Charmander in DECO 7350 PG-W01
+The document reflects the process of the team Charmander exploring the language barrier problem, finding insights into relevant literature, forming ideas and finishing the final product. The idea is creating an online platform that is based on games to provide access to language learners to learn a second language in a more original and creative way. Through the system, users are able to learn a new language from the basic to advanced, compete with other learners to test their learning effect and exchange learning experience with friends or learners they meet online.
