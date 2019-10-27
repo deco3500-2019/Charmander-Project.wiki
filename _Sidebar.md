@@ -1,6 +1,6 @@
 # [Home](https://github.com/deco3500-2019/Charmander-Project/wiki)
 
-# Proposal
+# [Proposal](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal)
 
 * [Introduction](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#1introduction)
 * [Domain/Problem Space](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#2domainproblem-space)
