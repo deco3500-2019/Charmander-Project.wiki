@@ -78,12 +78,16 @@ Third, for the physical matching game, all the female participants would not use
 
 Fourth, for the interface design, we are suggested to add return button in each second level page which we think is not important for a paper prototype, yet in the second stage, we need to add return button to improve user experience.
 
-####Stage 1 work allocation
+> **Stage 1 Work Allocation**
 
-Kun An: Paper prototype design, team pitch
-Bowen Jiang: Interview questions design, hold a team meeting, documentation management
-Solomon Ma: Interview participants, background research
-Liony: Team meeting minutes and interviews record, put forward ideas
+> Kun An: Paper prototype design, team pitch
+
+> Bowen Jiang: Interview questions design, hold a team meeting, documentation management
+
+> Solomon Ma: Interview participants, background research
+
+> Liony: Team meeting minutes and interviews record, put forward ideas
+
 
 Appendix
 
@@ -210,7 +214,7 @@ CIIN0006
 4、Add some reminders to learners if they want to match and meet people around in case any emergency happens.
 
 
-Stage 2 Medium prototype
+## Stage 2 Medium prototype
 
 Stand-up meeting 2（week 11）
 
@@ -320,7 +324,7 @@ The font style and interface style are not match,  you should uniform the font a
 
 
 
-Stage 3 Final product
+## Stage 3 Final product
 
 High fidelity prototype
 Final product
@@ -367,3 +371,11 @@ First, in terms of the matching game, meeting people offline could be splitted o
 Second, it is of great importance to provide diverse ways to play the game. For example, when users play the online matching game, the are required to write Chinese characters(as learning Chinese is default), which is difficult for learners if they are not so familiar or lack of practice with Chinese. Thus, for different levels of learners, the ways that players need to answer could be more different and diverse. Besides, the level of the two players should be similar in order to make the game competitive and fair enough.
 
 Third, as all the game rules are sent manually instead of sent by the system automatically, it could be addressed to make sure the system will work smoothly.
+
+# Appendix
+## Appendix 1
+
+## Appendix 2
+
+## Appendix 3
+
