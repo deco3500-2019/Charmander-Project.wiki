@@ -1,12 +1,25 @@
 # Proposal
 
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
-  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+* [Introduction](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#1introduction)
+* [Domain/Problem Space](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#2domainproblem-space)
+* [Design Opportunity/Concept](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#3design-opportunity--concept)
+    * [Design Concept](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#design-concept)
+    * [Existing Solution](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#existing-solution)
+    * [Target User/Audience](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#target-useraudience)
+    * [Design Personas](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#design-personas)
+    * [Social/Mobile Theory](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#socialmobile-theory)
+    * [Plan of Work](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#plan-of-work)
+* [Team](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#4team)
+    * [Team Members](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#41-team-members)
+    * [Team Meetings](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#42-team-meetings)
+    * [Team Communication](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#42-team-communication)
+        * [Engagement](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#421-engagement)
+        * [Absence](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#422-absence)
+        * [Task Division](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#423-task-division)
+        * [Dispute Resolution](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#424-dispute-resolution)
+* [SCORE Analysis](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#5score-analysis)
+* [References](https://github.com/deco3500-2019/Charmander-Project/wiki/Proposal#6reference)
+
 
 # Final Report
 
