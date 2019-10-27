@@ -105,31 +105,25 @@ According to the evaluation of interview 1 and interview 2, we plan to choose th
 * Online course
 
 
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/medium-online-course1.png" width=200>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/medium-online-course2.png" width=200>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/medium-online-course3.png" width=200>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/medium-online-course4.png" width=200>
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/medium-online-course5.png" width=200>
-
-
 As above, in the online course page, we provide different topics to users, they can choose what they want by clicking it, and for the topic of food and drinks, they will learn a lot of words, and the pronunciation, picture, and meaning and Chinese characters of that word are provided for them to learn. For travel talk, there are some poem sentences and translation about traveling is provided for them to learn.
 
 * Matching
 
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game1.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game2.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game3.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game4.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game5.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game6.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game7.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game8.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game9.png" width=200 align="left">
-<img src="https://github.com/deco3500-2019/Charmander-Project/blob/Sulaimanma-medium/medium-game10.png" width=200 align="left">
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game1.png" alt="Medium Game 1" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game2.png" alt="Medium Game 2" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game3.png" alt="Medium Game 3" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game4.png" alt="Medium Game 4" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game5.png" alt="Medium Game 5" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game6.png" alt="Medium Game 6" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game7.png" alt="Medium Game 7" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game8.png" alt="Medium Game 8" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game9.png" alt="Medium Game 9" width=150>
+<img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-game10.png" alt="Medium Game 10" width=150>
+
 
 In this part, if users click the lightning label, they will enter the matching page, and they can choose to do a digital match or physical match. For digital match, they will be matched by a person according to the scope they choose. And both of them need to start to pick the correct image for the given words at the same time, and the one who answers it faster and right will get the score. For the physical matches, users will randomly match with a person according to the scope they chose. And after they hot matched, they will enter a chat window to talk with each other, they can share their location with the other one, in this way he/she will know his location and decide whether to meet him/her or not. And there is a help button if people click that, it will be some security tips providing to them for ensuring their safety.
 
-Feedback and suggestion
+### Feedback and suggestion
 
 According to interview 3, positive feedback is that our interface is good and the game function is attractive for them. Besides, there are also many concerns and suggestions are very helpful to perfect our prototype.
 
@@ -173,12 +167,12 @@ There are several technical problems required solution before building the final
 From the suggestion of the tutor, we can use the chatting room and invite all the users into this room to have a quiz game based on what they learned by our application. The initial idea of our team is to use software like WeChat or WhatsApp. However, in terms of the feature that the Adobe XD file can be simply embedded into the website, we want to find web-based chatting tools. Thereby, tlk.io completely matches all the requirements and also effortlessly be implemented on our website.
 
 Therefore, the first version of the prototype is the website contains the XD files and tlk.io. There is the workflow of this patch prototype:
- 
+![Workflow V1](https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/workflow%20v1.JPG?raw=true) 
 
 After refining the UI of our application, we conducted a rapid heuristic walkthrough section with peers to gather the data about potential usability problems and functionality. From this section, the reflections gave us the direction to modify the interaction of the application (“ The quiz is not that attractive and the game needs to be more interactive rather than simply answer the questions.”). In terms of that, our team decided to use unity to build an intuitive and attractive game with vivid objects as the medium between different languages. It is still hard for us to build the unity game with the online multiple player mode, thereby, the final concept was combining the interactive unity game and the quiz in tlk.io. to simulate the completed workflow of the digital matching function. 
 
 After building the first unity game, our team had a group meeting to evaluate its cons and pros and finally decided to eliminate all the educational elements inside the scene because the game should be a tool for users to test the outcome of the current learning. Besides, in order to fulfill the integration of our project, the unity file should be uploaded to our website as well. There is an external website called Simmer.io, which is the public place to release the unity games and gives the user the authority to share the game in their HTML file. Here is the workflow of the new version of the prototype:
-
+![Workflow V2](https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/workflow.JPG?raw=true)
 
 ### Team Management Reflection
 
