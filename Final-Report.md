@@ -35,11 +35,11 @@ Since drawing a quick sketch may be a fast way to obtain users' feedback, we dec
 
 Of course, before making the final paper prototype, the team decides to conduct some interviews to collect some users’ needs and feedback to help build relevant functionalities. And according to the interviewers(CIIN0001 to CIIN0003), two apps Duolingo and Drop are interesting and useful for learning a new language, as both apps provide new methods, say, learning through memorizing images and learning with basic pronunciation instruction. Thus, we decide to take advantage of these two apps to improve the learning method design. Besides, the users also show positive attitudes towards games, music, and meeting with people as well. Therefore, through both paper research and users’ feedback, we consider adding a quiz game in the app to strengthen the competition between users and test the learning effect of these users so that they are not only able to entertain and enjoy learning time but are able to be motivated to keep learning by competition. And due to the inspiration of the game Pokemon Go, we also consider making an offline matching and communicating game. The idea is about matching people around the campus, and they have to move around in order to encounter people.
 
-### Paper prototype
+### Paper Prototype
   
 After considering all possible functionalities that can meet the users’ needs in the app, we accomplish the paper prototype. The images below are the pages of each page, there is also a concise introduction of these pages.
 
-* Online courses 
+* Online Courses 
 
 
 1. Basic language: including greetings, numbers. To make sure users first grasp the basic daily language, which is appropriate for beginners. Users need to click the icons in the middle to enter into the learning page.
@@ -124,7 +124,7 @@ As above, in the online course page, we provide different topics to users, they 
 
 In this part, if users click the lightning label, they will enter the matching page, and they can choose to do a digital match or physical match. For digital match, they will be matched by a person according to the scope they choose. And both of them need to start to pick the correct image for the given words at the same time, and the one who answers it faster and right will get the score. For the physical matches, users will randomly match with a person according to the scope they chose. And after they hot matched, they will enter a chat window to talk with each other, they can share their location with the other one, in this way he/she will know his location and decide whether to meet him/her or not. And there is a help button if people click that, it will be some security tips providing to them for ensuring their safety.
 
-### Feedback and suggestion
+### Feedback and Suggestion
 
 According to interview 3, positive feedback is that our interface is good and the game function is attractive for them. Besides, there are also many concerns and suggestions are very helpful to perfect our prototype.
 
@@ -147,10 +147,10 @@ Last but not least, it is we should make it more easy for users to understand ho
 > Liony: Perfect concept, preparation for the high-fidelity prototype.
 
 ## Stage 3 Final product
-### High fidelity prototype
+### High Fidelity Prototype
 ![Final](https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/final.JPG)
 
-### Project process reflection
+### Project Process Reflection
 
 The project starts in week 5. The first couple of weeks are making prepare work for the project, including team building, draft initial team charter, choose a specific domain and brainstorm the initial idea regarding the focused area. Viewing back, the idea experiences several slight changes. In week 6, we make a brief pitch regarding the project idea. At first, we make background research, yet fail to refer to enriching and enough evidence to support our idea. Besides, we do conduct investigations of existing apps or solutions, such as Duolingo, Cambly, Lingvist, in order to get inspired. Although we have the plan to make the app game-based, the idea is still not mature. 
 
@@ -183,7 +183,7 @@ After building the first unity game, our team had a group meeting to evaluate it
 
 As a whole, the team management and collaboration of all team members are effective and efficient. The team holds a meeting on a weekly basis, normally on Monday afternoon and Friday afternoon. Members actively contribute to coming up with ideas, accomplishing allocated work in time, more importantly, all members are willing to help others finish work. Although during the whole project,  we encounter different problems, by brainstorming and responding efficiently and quickly, we are able to address issues and accomplish work on time. However, for the final product, the team should have finished user test and gather some feedback to improve it before the demonstration in the workshop, by so, the final product shows a more clear and perfect image for all tutors.
 
-### Future improvement
+### Future Improvement
 
 There still are some issues to be addressed of the final product and the team would take steps to make further improvements in the future. 
 
@@ -205,7 +205,7 @@ Initial idea test Interview 1 (Before finishing paper prototype)
 * Recorder
 * Question sheet
 
-### Interview 1 questions
+### Interview 1 Questions
 1. What’s your first language?
 2. Can you speak another language? (If yes skip tp Q6)
 3. Have you ever wanted to learn a new language?
