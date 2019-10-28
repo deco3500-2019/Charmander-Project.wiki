@@ -181,6 +181,7 @@ Last but not least, it is we should make it more easy for users to understand ho
 ## Stage 3 Final product
 ### High Fidelity Prototype
 ![Final](https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/final.JPG)
+This is the final product page shown in a website. It consists of three different parts. The left part is the app's system which is made by adobe XD, users learn online courses through the high fidelity prototype. The middle part which is made by Unity is the matching game page that enables users to know the questions. The right part which embeds tlk.io is the chatting channel as well as the answering page. Users need to answer questions and submit them to the channel, they will recieve the outcome through it as well. They can also chat in the channel by playing the offline game. The images below show the final improved high fidelity prototype according to the previous feedback.
 
 <p align="center">
 <img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/high-1.png" alt="HFP Page 1" width="100">
