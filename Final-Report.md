@@ -246,6 +246,17 @@ Second, it is of great importance to providing diverse ways to play the game. Fo
 
 Third, as all the game rules are sent manually instead of sent by the system automatically, it could be addressed to make sure the system will work smoothly.
 
+> **Stage 3 Work Allocation**
+
+> Kun An: Pitch, Report Content
+
+> Bowen Jiang: Game, Website
+
+> Solomon Ma: Poster Content, Report Content
+
+> Liony: Conference Poster, High Fidelity Prototype
+
+
 # Appendix
 ## Appendix 1
 Initial idea test Interview 1 (Before finishing paper prototype)
