@@ -12,12 +12,10 @@ Therefore, we focus on helping these people learn a second language better and o
 
 # Process
 
-The whole design process consists of three main different phases, the first stage is forming the initial idea and then making the low fidelity prototype. Then based on the interview and feedback, the team accomplishes the medium-fidelity prototype. Phase three focusing on improving the prototype and then finishes achieving the core functionality of the system.
+The whole design process consists of three main different phases, the first stage is forming the initial idea and then making the low fidelity prototype. Then based on the interview and feedback, the team accomplishes the medium-fidelity prototype. Phase three focusing on improving the prototype, the team needs to finish achieving the core functionality of the system.
 
 
 ## Stage 1 Low fidelity prototype 
-
-### Concept Proposal
 
 ### Stand-up Meeting 1 (Week 9)
 
@@ -139,7 +137,7 @@ According to the evaluation of interview 1 and interview 2, we plan to choose th
 <img src="https://github.com/deco3500-2019/Charmander-Project/blob/master/Images/medium-online-course5.png" alt="medium-online-course5" width=100>
 </p>
 
-As above, in the online course page, we provide different topics to users, they can choose what they want by clicking it, and for the topic of food and drinks, they will learn a lot of words, and the pronunciation, picture, and meaning and Chinese characters of that word are provided for them to learn. For travel talk, there are some poem sentences and translation about traveling is provided for them to learn.
+As shown above, in the online course page, we provide different topics to users, they can choose what they want by clicking it, and for the topic of food and drinks, they will learn a lot of words, and the pronunciation, picture, and meaning and Chinese characters of that word are provided for them to learn. For travel talk, there are some poem sentences and translation about traveling is provided for them to learn.
 
 * Matching
 
@@ -160,7 +158,7 @@ In this part, if users click the lightning label, they will enter the matching p
 
 ### Feedback and Suggestion
 
-According to interview 3, positive feedback is that our interface is good and the game function is attractive for them. Besides, there are also many concerns and suggestions are very helpful to perfect our prototype.
+According to interview 3, the positive feedback is that our interface is good and the game function is attractive for them. Besides, there are also many concerns and suggestions are very helpful to perfect our prototype.
 
 Firstly, it is an icon. All of the testers feel confused about the icons, especially for the lightning icon, all of them do not think it is a matching icon, so in the process of finding the matching part, they looked very confused, so we plan to change it to a game controller icon to represent matching game, and it is more suitable. Besides, for other icons, we should modify the color and size to make them look more uniform.
 
