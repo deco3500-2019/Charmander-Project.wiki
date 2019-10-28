@@ -260,6 +260,7 @@ Third, as all the game rules are sent manually instead of sent by the system aut
 # Appendix
 ## Appendix 1
 Initial idea test Interview 1 (Before finishing paper prototype)
+
 **Purpose**
 1. Test the efficiency and effectiveness of learning Chinese and another language (such as Bahasa)
 2. Get insights of which elements work or not 
